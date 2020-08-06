@@ -2,7 +2,7 @@
 
 ## Requirements
 
-1. You must have an account on [NPM](https://www.npmjs.com/), be assigned as a maintainer of the [blaze-vue](https://www.npmjs.com/package/blaze-vue) package, and have two-factor authentication enabled
+1. You must have an account on [NPM](https://www.npmjs.com/) with two-factor authentication enabled, and be assigned as a maintainer of the [blaze-vue](https://www.npmjs.com/package/blaze-vue) package
 2. you must be logged into npm via your terminal using `npm login` (`yarn publish` should ask for your password/2FA, if you're using that)
 3. have the code ready to publish with the version in package.json and changelog appropriately changed
 
