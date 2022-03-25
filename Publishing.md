@@ -10,7 +10,7 @@
 
 In the package.json there is a "pre-publish" command. Think of this as a place to run your build command as needed. When you run the publish command it will know what to do based on this command.
 
-1. Push the git tag in the format of `vx.y.z` (eg `v1.2.3`) where x is major version, y is minor and z is patch. Ideally the versioning follows [semver](https://semver.org/) aka Semantic Versioning
+1. Push the git tag in the format of `vx.y.z` (eg `v1.2.3`) where x is major version, y is minor and z is patch. Ideally the versioning follows [semver](https://semver.org/).
 
 2. Make sure your local clone is clean, or preferably clone into a separate directory that is used only for building.
 
