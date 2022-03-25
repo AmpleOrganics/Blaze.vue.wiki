@@ -12,7 +12,9 @@ In the package.json there is a "pre-publish" command. Think of this as a place t
 
 1. Push the git tag in the format of `vx.y.z` (eg `v1.2.3`) where x is major version, y is minor and z is patch. Ideally the versioning follows [semver](https://semver.org/) aka Semantic Versioning
 
-2. checkout the tag that you pushed locally, then run `yarn publish`. If it asks for a new version, make sure it matches the version number you already used for your git tag and in package.json.
+2. Make sure your local clone is clean, or preferably clone into a separate directory that is used only for building.
+
+3. Check out the tag that you pushed locally, then run `yarn publish`. If it asks for a new version, make sure it matches the version number you already used for your git tag and in package.json.
 
 Congrats 😅😅😅😅
 
